@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <img src="./data-city.svg" width="100%" alt="Norhan's Data City" />
+  <img src="./data-city.png" width="100%" alt="Norhan's Data City" />
 </p>
 
 ### 👩‍💻 About me
