@@ -1,9 +1,9 @@
-- 👋 Hi, I’m Nour
-- 👀 I’m interested in editing and montage, and its background. 
-- 🌱 I’m currently learning computer science
-- 💞️ I’m looking to collaborate on app design 
-- 📫 How to reach me via email
-- 😄 Pronouns: she/her (female)
-- ⚡ Fun fact: passionate and hardworking when working on a topic of interest 
+### Hi, I’m Nour
 
+I’m a Computer Science and Data Science senior specializing in **data engineering, data extraction, and analytics**, alongside full-stack web development. I also have a strong creative side—interested in visual design, editing, and turning complex ideas into clean, usable interfaces.
 
+- **Focus:** Data Engineering, Analytics & Full-Stack Web Development
+- **Stack:** Python, C++, JavaScript, Node.js, Express, SQL, MongoDB, PostgreSQL, HTML/CSS
+- **Looking to collaborate on:** Data projects, web apps, and UI/UX-focused builds
+- **Reach me:** [Add your email here]
+- **Pronouns:** she/her
